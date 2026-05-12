@@ -1,0 +1,177 @@
+/* BODY */
+body
+{
+    font-family: Arial, sans-serif;
+    background-color: #f8f3ee;
+    color: #333;
+}
+
+/* CONTENT AREA */
+.content
+{
+    padding: 18px;
+}
+
+/* HEADER */
+.ui-header
+{
+    background: #8b5e3c !important;
+    border: none !important;
+    color: white !important;
+}
+
+.ui-header h1
+{
+    color: white !important;
+    font-size: 24px !important;
+    letter-spacing: 1px;
+}
+
+/* FOOTER */
+.ui-footer
+{
+    background: #6f4e37 !important;
+    border: none !important;
+    color: white !important;
+    text-align: center;
+    padding: 8px;
+}
+
+.ui-footer h4
+{
+    color: white !important;
+    font-size: 14px;
+}
+
+/* MAIN BANNER IMAGE */
+.banner
+{
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-bottom: 20px;
+
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.2);
+}
+
+/* HEADINGS */
+.content h2
+{
+    text-align: center;
+    color: #6f4e37;
+    margin-bottom: 12px;
+    font-size: 28px;
+}
+
+/* PARAGRAPH */
+.content p
+{
+    text-align: center;
+    font-size: 17px;
+    line-height: 28px;
+    color: #555;
+    margin-bottom: 20px;
+}
+
+/* LISTVIEW */
+.ui-listview
+{
+    border-radius: 10px !important;
+    overflow: hidden;
+}
+
+/* LIST ITEMS */
+.ui-listview li
+{
+    background-color: #fffaf5 !important;
+    border-color: #e0d3c5 !important;
+}
+
+/* MENU IMAGES */
+.ui-listview img
+{
+    width: 90px !important;
+    height: 90px !important;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-top: 8px;
+}
+
+/* MENU TEXT */
+.ui-listview h2
+{
+    color: #6f4e37 !important;
+    font-size: 20px !important;
+}
+
+.ui-listview p
+{
+    color: #8b5e3c !important;
+    font-weight: bold;
+}
+
+/* BUTTONS */
+.ui-btn
+{
+    background: #8b5e3c !important;
+    border: none !important;
+    color: white !important;
+
+    border-radius: 8px !important;
+
+    font-size: 16px !important;
+
+    padding: 12px !important;
+
+    margin-top: 15px !important;
+}
+
+.ui-btn:hover
+{
+    background: #6f4e37 !important;
+}
+
+/* FORM */
+form
+{
+    margin-top: 10px;
+}
+
+/* LABELS */
+label
+{
+    color: #6f4e37;
+    font-weight: bold;
+    margin-bottom: 6px;
+}
+
+/* INPUT FIELDS */
+input,
+textarea
+{
+    margin-bottom: 15px !important;
+
+    border-radius: 8px !important;
+
+    border: 1px solid #c8b6a6 !important;
+}
+
+/* RESPONSIVE */
+@media screen and (max-width: 600px)
+{
+    .banner
+    {
+        height: 180px;
+    }
+
+    .content h2
+    {
+        font-size: 24px;
+    }
+
+    .content p
+    {
+        font-size: 15px;
+    }
+}
